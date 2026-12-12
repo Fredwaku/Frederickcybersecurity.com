@@ -1,0 +1,3 @@
+/post s=:slug /intelligence/:slug/ 301!
+/post/ s=:slug /intelligence/:slug/ 301!
+/intelligence/:slug/ /post/ 200
